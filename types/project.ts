@@ -16,7 +16,7 @@ export interface Project {
   summary: string;
   description: string;
   dateRange: string | null;
-  status: 'Independent project' | 'Independent recreation' | 'Academic project';
+  status: 'Independent project' | 'Independent recreation' | 'Independent concept' | 'Academic project';
   role: string;
   projectType: string;
   categories: Category[];

@@ -86,7 +86,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/100xdev_backend"
       }
     ],
-    "archiveOrder": 4
+    "archiveOrder": 5
   },
   {
     "shortTitle": "HuntIQ",
@@ -212,7 +212,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/netflix-clone-server"
       }
     ],
-    "archiveOrder": 5
+    "archiveOrder": 6
   },
   {
     "shortTitle": "Complete Chat",
@@ -284,7 +284,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/Persistent-Distributed-Chat-App"
       }
     ],
-    "archiveOrder": 6
+    "archiveOrder": 7
   },
   {
     "shortTitle": "Vehicle Monitoring",
@@ -348,7 +348,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/realtime-vehicle-monitoring"
       }
     ],
-    "archiveOrder": 7
+    "archiveOrder": 8
   },
   {
     "shortTitle": "Dental App",
@@ -420,7 +420,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/student-dental-checkup-app"
       }
     ],
-    "archiveOrder": 8
+    "archiveOrder": 9
   },
   {
     "shortTitle": "News App",
@@ -475,7 +475,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/news_app_pingolearn"
       }
     ],
-    "archiveOrder": 12
+    "archiveOrder": 13
   },
   {
     "shortTitle": "OCR / Braille",
@@ -526,7 +526,70 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/braille-and-text"
       }
     ],
-    "archiveOrder": 13
+    "archiveOrder": 14
+  },
+  {
+    "shortTitle": "Mark Cuban Universe",
+    "description": "I reimagined a company portfolio as one continuous, scroll-driven 3D journey through themed worlds, built on a single WebGL canvas.",
+    "dateRange": null,
+    "status": "Independent concept",
+    "role": "Creative development & 3D engineering",
+    "projectType": "Interactive 3D web",
+    "featured": false,
+    "ownership": "Unofficial, fan-made concept. Mark Cuban Companies names, archive entries and logos belong to their respective owners. No affiliation or endorsement.",
+    "implemented": [
+      "Scroll-driven cinematic timeline",
+      "Procedural 3D worlds",
+      "Company detail pages and collections",
+      "Adaptive rendering quality",
+      "Reduced-motion and no-WebGL fallbacks"
+    ],
+    "planned": [],
+    "media": [
+      {
+        "src": "/projects/markcuban/sharktank.jpg",
+        "alt": "The Shark Tank pavilion at night: a lit sign tower, stone piers and a glowing forecourt under searchlights",
+        "width": 1584,
+        "height": 891,
+        "source": "https://markcuban.vercel.app/",
+        "caption": "The Shark Tank pavilion: the first world of the journey, built procedurally in Three.js"
+      },
+      {
+        "src": "/projects/markcuban/healthcare.jpg",
+        "alt": "The Healthcare world: a glass institute with a glowing cross on a floating island with waterfalls",
+        "width": 1584,
+        "height": 891,
+        "source": "https://markcuban.vercel.app/",
+        "caption": "The Healthcare world: a glass institute on a floating island, built procedurally in Three.js"
+      }
+    ],
+    "caseStudy": {
+      "context": "I reimagined a company portfolio as one continuous, scroll-driven 3D journey through themed worlds, built on a single WebGL canvas.",
+      "architecture": []
+    },
+    "slug": "mark-cuban-universe",
+    "title": "Mark Cuban Universe",
+    "subtitle": "A company portfolio, as a cinematic journey.",
+    "summary": "I reimagined a company portfolio as one continuous, scroll-driven 3D journey through themed worlds, built on a single WebGL canvas.",
+    "categories": [
+      "Web / Frontend"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "React Three Fiber",
+      "Three.js",
+      "GSAP ScrollTrigger",
+      "Lenis"
+    ],
+    "capabilities": [
+      "3D / WebGL",
+      "Scroll-driven animation",
+      "Rendering performance"
+    ],
+    "links": [],
+    "archiveOrder": 2
   },
   {
     "shortTitle": "Dodo Documentation",
@@ -594,7 +657,7 @@ const content: Project[] = [
         "href": "https://dodo-docs-ui.vercel.app/introduction"
       }
     ],
-    "archiveOrder": 2
+    "archiveOrder": 3
   },
   {
     "shortTitle": "ALBA Cars 360",
@@ -661,7 +724,7 @@ const content: Project[] = [
         "href": "https://alba-cars-360.vercel.app"
       }
     ],
-    "archiveOrder": 3
+    "archiveOrder": 4
   },
   {
     "shortTitle": "Meatzy",
@@ -740,7 +803,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/Meatzy_localarea_admin"
       }
     ],
-    "archiveOrder": 11
+    "archiveOrder": 12
   },
   {
     "shortTitle": "Pharmacy UI",
@@ -794,7 +857,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/almutawa_pharmacy_clone"
       }
     ],
-    "archiveOrder": 9
+    "archiveOrder": 10
   },
   {
     "shortTitle": "SNKR Store UI",
@@ -848,7 +911,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/snkr_clone"
       }
     ],
-    "archiveOrder": 10
+    "archiveOrder": 11
   }
 ];
 
@@ -858,6 +921,7 @@ hunt.featuredOrder=1;
 content.find(p=>p.slug==='100xdev')!.featuredOrder=2;
 const demos: Record<string,string> = {
   huntiq:'https://huntiq.in',
+  'mark-cuban-universe':'https://markcuban.vercel.app/',
   'alba-cars':'https://alba-cars-360.vercel.app/',
   'dodo-documentation':'https://dodo-docs-ui.vercel.app/',
   snkr:'https://althaf-codes.github.io/snkr_clone_web/',

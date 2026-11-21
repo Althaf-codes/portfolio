@@ -29,7 +29,7 @@ test('filters, URL state, navigation and capability keyboard interaction',async(
   const offline=page.getByRole('button',{name:'03 Offline'});await offline.focus();await page.keyboard.press('Enter');
   await expect(page.getByRole('heading',{name:'Keep the content close.'})).toBeVisible();
   await page.getByRole('button',{name:'Reveal the engineering'}).click();await expect(page.getByText('Product APIs & real-time events')).toBeVisible();
-  await page.getByRole('button',{name:'Web / Frontend',exact:true}).click();await expect(page).toHaveURL(/category=Web/);await expect(page.getByText('3 projects · Web / Frontend')).toBeVisible();
+  await page.getByRole('button',{name:'Web / Frontend',exact:true}).click();await expect(page).toHaveURL(/category=Web/);await expect(page.getByText('4 projects · Web / Frontend')).toBeVisible();
   await page.reload();await expect(page.getByRole('button',{name:'Web / Frontend',exact:true})).toHaveAttribute('aria-pressed','true');
   await page.goto('/work/100xdev');await expect(page.getByRole('heading',{name:'100xDev',exact:true})).toBeVisible();
   await page.goto('/work/not-a-project');await expect(page.getByRole('heading',{name:'A different direction.'})).toBeVisible();
@@ -42,7 +42,7 @@ test('mobile navigation and reduced motion',async({page})=>{
 });
 test('accessibility home and case study',async({page})=>{
   test.setTimeout(180000);
-  for(const route of ['/','/work','/work/100xdev','/work/huntiq','/work/dodo-documentation','/work/alba-cars','/work/video-on-demand']){await page.goto(route);const results=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();expect(results.violations,route).toEqual([])}
+  for(const route of ['/','/work','/work/100xdev','/work/huntiq','/work/mark-cuban-universe','/work/dodo-documentation','/work/alba-cars','/work/video-on-demand']){await page.goto(route);const results=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();expect(results.violations,route).toEqual([])}
 });
 
 test('case studies retain layout and truthful visitor-facing content across viewports',async({page})=>{
@@ -67,8 +67,9 @@ test('archive priority and interactive accessibility',async({page})=>{
   await page.goto('/work');
   const rows=page.locator('main a[href^="/work/"]').filter({has:page.locator('h3')});
   await expect(rows.nth(0)).toHaveAttribute('href','/work/huntiq');
-  await expect(rows.nth(1)).toHaveAttribute('href','/work/dodo-documentation');
-  await expect(rows.nth(2)).toHaveAttribute('href','/work/alba-cars');
+  await expect(rows.nth(1)).toHaveAttribute('href','/work/mark-cuban-universe');
+  await expect(rows.nth(2)).toHaveAttribute('href','/work/dodo-documentation');
+  await expect(rows.nth(3)).toHaveAttribute('href','/work/alba-cars');
   await page.goto('/');
   await page.getByRole('button',{name:'Reveal the engineering'}).click();
   await page.getByRole('button',{name:'03 Offline'}).click();
