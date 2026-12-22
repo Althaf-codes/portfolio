@@ -5,6 +5,7 @@ export const site = {
   linkedin: null as string | null,
   resume: '/resume/Althafar-Ali-Resume.pdf',
   url: process.env.NEXT_PUBLIC_SITE_URL || null,
-  description: 'Product Engineer based in India with 4+ years of hands-on project-building experience across Flutter, full-stack applications, real-time systems and AI automation. Open to opportunities.',
+  description: 'Freelance product engineer and SaaS founder in India. I design and build products end to end, from Flutter apps and AI-powered SaaS to cinematic, hand-drawn web experiences. Creator, coming soon.',
+  role: 'Freelance Product Engineer & SaaS Founder',
 };
 

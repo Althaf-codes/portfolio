@@ -86,7 +86,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/100xdev_backend"
       }
     ],
-    "archiveOrder": 5
+    "archiveOrder": 8
   },
   {
     "shortTitle": "HuntIQ",
@@ -212,7 +212,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/netflix-clone-server"
       }
     ],
-    "archiveOrder": 6
+    "archiveOrder": 9
   },
   {
     "shortTitle": "Complete Chat",
@@ -284,7 +284,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/Persistent-Distributed-Chat-App"
       }
     ],
-    "archiveOrder": 7
+    "archiveOrder": 10
   },
   {
     "shortTitle": "Vehicle Monitoring",
@@ -348,7 +348,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/realtime-vehicle-monitoring"
       }
     ],
-    "archiveOrder": 8
+    "archiveOrder": 11
   },
   {
     "shortTitle": "Dental App",
@@ -420,7 +420,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/student-dental-checkup-app"
       }
     ],
-    "archiveOrder": 9
+    "archiveOrder": 12
   },
   {
     "shortTitle": "News App",
@@ -475,7 +475,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/news_app_pingolearn"
       }
     ],
-    "archiveOrder": 13
+    "archiveOrder": 16
   },
   {
     "shortTitle": "OCR / Braille",
@@ -526,7 +526,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/braille-and-text"
       }
     ],
-    "archiveOrder": 14
+    "archiveOrder": 17
   },
   {
     "shortTitle": "Mark Cuban Universe",
@@ -590,6 +590,188 @@ const content: Project[] = [
     ],
     "links": [],
     "archiveOrder": 2
+  },
+  {
+    "shortTitle": "Basil Joseph",
+    "description": "I made a scroll-driven pitch website for Basil Joseph Entertainment, told by Superbaby from the company logo, with every scene drawn and animated in SVG.",
+    "dateRange": null,
+    "status": "Independent concept",
+    "role": "Concept, illustration & creative development",
+    "projectType": "Interactive storytelling",
+    "featured": false,
+    "ownership": "Unofficial pitch concept. Basil Joseph Entertainment, its logo character and the films referenced belong to their respective owners. No affiliation.",
+    "implemented": [
+      "Scroll-scrubbed hero animation",
+      "Hand-built SVG characters",
+      "Interactive tickle game with sound",
+      "Comic-book filmography",
+      "Animated scene transitions"
+    ],
+    "planned": [],
+    "media": [
+      {
+        "src": "/projects/basil/oops.jpg",
+        "alt": "Superbaby stands beside the toppled Leaning Tower under a giant red “Oops.”",
+        "width": 1600,
+        "height": 900,
+        "source": "E:/basiljoseph_website/recordings/wide.mp4",
+        "caption": "The big push: scroll straightens the tower, then Superbaby pokes it once too often."
+      },
+      {
+        "src": "/projects/basil/tickle.jpg",
+        "alt": "Superbaby laughing as HA HA bursts around him beside a giggle-o-meter",
+        "width": 1600,
+        "height": 900,
+        "source": "E:/basiljoseph_website/recordings/wide.mp4",
+        "caption": "The tickle test: rub the feather over Superbaby and he laughs Basil’s famous laugh."
+      }
+    ],
+    "caseStudy": {
+      "context": "",
+      "architecture": []
+    },
+    "slug": "basil-joseph",
+    "title": "Basil Joseph Entertainment",
+    "subtitle": "A very small hero. A very big problem.",
+    "summary": "A scroll-driven pitch website told by Superbaby, with every scene hand-drawn and animated in SVG.",
+    "categories": [
+      "Web / Frontend"
+    ],
+    "stack": [
+      "Vite",
+      "JavaScript",
+      "GSAP ScrollTrigger",
+      "Lenis",
+      "SVG",
+      "Web Audio"
+    ],
+    "capabilities": [
+      "Illustration",
+      "Scroll storytelling",
+      "Interaction design"
+    ],
+    "links": [],
+    "archiveOrder": 3
+  },
+  {
+    "shortTitle": "Call Me Santa",
+    "description": "I built and launched Call Me Santa: parents book a personal AI voice call from Santa for their child, who answers right in the browser.",
+    "dateRange": null,
+    "status": "Independent project",
+    "role": "Founder · product, design & full-stack engineering",
+    "projectType": "Micro-SaaS",
+    "featured": false,
+    "ownership": "",
+    "implemented": [
+      "AI voice agent with a personal brief",
+      "Booking and checkout",
+      "Browser call with a full-screen ringing screen",
+      "Post-call summary emails",
+      "Printable keepsake certificate"
+    ],
+    "planned": [],
+    "media": [
+      {
+        "src": "/projects/santa/home.jpg",
+        "alt": "Call Me Santa home page: “Santa is calling your little one!” beside a phone showing an incoming call from Santa Claus",
+        "width": 1600,
+        "height": 900,
+        "source": "https://callmesanta.online/",
+        "caption": "Santa is calling: a personal, magical call from the North Pole."
+      }
+    ],
+    "caseStudy": {
+      "context": "",
+      "architecture": []
+    },
+    "slug": "call-me-santa",
+    "title": "Call Me Santa",
+    "subtitle": "Santa is calling your little one.",
+    "summary": "A paid micro-SaaS that books a personal AI voice call from Santa, answered right in the browser.",
+    "categories": [
+      "Full Stack",
+      "AI / Automation",
+      "Web / Frontend"
+    ],
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "ElevenLabs Conversational AI",
+      "Supabase",
+      "PayPal",
+      "Dodo Payments",
+      "Cloudflare"
+    ],
+    "capabilities": [
+      "Voice AI",
+      "Payments",
+      "Product launch"
+    ],
+    "links": [],
+    "archiveOrder": 4
+  },
+  {
+    "shortTitle": "Road to Doomsday",
+    "description": "I built a fan-made chronicle of the Marvel Cinematic Universe in story order: 55 titles on one scroll-drawn time stream, leading to Avengers: Doomsday.",
+    "dateRange": null,
+    "status": "Independent project",
+    "role": "Product, design & full-stack engineering",
+    "projectType": "Fan product",
+    "featured": false,
+    "ownership": "Unofficial fan project. Marvel titles, characters and artwork belong to their respective owners. No affiliation.",
+    "implemented": [
+      "Scroll-drawn story-order timeline",
+      "Watched-progress tracking",
+      "Character, guide and event archives",
+      "Per-country release countdown",
+      "Live visitor counter"
+    ],
+    "planned": [],
+    "media": [
+      {
+        "src": "/projects/doomsday/home.jpg",
+        "alt": "Road to Doomsday home: metallic DOOMSDAY title beside Doctor Doom’s mask inside a ring of inscriptions",
+        "width": 1600,
+        "height": 900,
+        "source": "https://doomsday-chronicle.vercel.app/",
+        "caption": "The poster-wall hero, graded in Doom green and gold."
+      },
+      {
+        "src": "/projects/doomsday/timeline.jpg",
+        "alt": "The time stream: MCU titles as dossier cards along a glowing scroll-drawn line",
+        "width": 1600,
+        "height": 900,
+        "source": "https://doomsday-chronicle.vercel.app/",
+        "caption": "The time stream: every title in story order, sealed as you watch."
+      }
+    ],
+    "caseStudy": {
+      "context": "",
+      "architecture": []
+    },
+    "slug": "road-to-doomsday",
+    "title": "Road to Doomsday",
+    "subtitle": "Fifty-five stories. One unbroken line through time.",
+    "summary": "A fan-made MCU chronicle in story order, with a scroll-drawn time stream and watched-progress tracking.",
+    "categories": [
+      "Full Stack",
+      "Web / Frontend"
+    ],
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Redis",
+      "Vercel"
+    ],
+    "capabilities": [
+      "Content design",
+      "Scroll interaction",
+      "Product launch"
+    ],
+    "links": [],
+    "archiveOrder": 5
   },
   {
     "shortTitle": "Dodo Documentation",
@@ -657,7 +839,7 @@ const content: Project[] = [
         "href": "https://dodo-docs-ui.vercel.app/introduction"
       }
     ],
-    "archiveOrder": 3
+    "archiveOrder": 6
   },
   {
     "shortTitle": "ALBA Cars 360",
@@ -724,7 +906,7 @@ const content: Project[] = [
         "href": "https://alba-cars-360.vercel.app"
       }
     ],
-    "archiveOrder": 4
+    "archiveOrder": 7
   },
   {
     "shortTitle": "Meatzy",
@@ -803,7 +985,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/Meatzy_localarea_admin"
       }
     ],
-    "archiveOrder": 12
+    "archiveOrder": 15
   },
   {
     "shortTitle": "Pharmacy UI",
@@ -857,7 +1039,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/almutawa_pharmacy_clone"
       }
     ],
-    "archiveOrder": 10
+    "archiveOrder": 13
   },
   {
     "shortTitle": "SNKR Store UI",
@@ -911,7 +1093,7 @@ const content: Project[] = [
         "href": "https://github.com/Althaf-codes/snkr_clone"
       }
     ],
-    "archiveOrder": 11
+    "archiveOrder": 14
   }
 ];
 
@@ -922,6 +1104,8 @@ content.find(p=>p.slug==='100xdev')!.featuredOrder=2;
 const demos: Record<string,string> = {
   huntiq:'https://huntiq.in',
   'mark-cuban-universe':'https://markcuban.vercel.app/',
+  'call-me-santa':'https://callmesanta.online/',
+  'road-to-doomsday':'https://doomsday-chronicle.vercel.app/',
   'alba-cars':'https://alba-cars-360.vercel.app/',
   'dodo-documentation':'https://dodo-docs-ui.vercel.app/',
   snkr:'https://althaf-codes.github.io/snkr_clone_web/',
