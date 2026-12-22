@@ -2,13 +2,15 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { motion, useMotionValueEvent, useReducedMotion, useScroll, useTransform } from 'motion/react';
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { FeaturedChapter } from '@/data/featured';
 import { DevMeetSketch } from './DevMeetSketch';
 import { palette } from '@/data/theme';
 import s from './sketch.module.css';
 
 const PAPER=palette.paper,INK='#1c1a17',ACCENT='#bf3820';
+// Below this width chapters stop pinning, so the reveal follows the frame itself instead of the section.
+const MOBILE='(max-width: 860px)';
 
 export function Chapter({c,index,total}:{c:FeaturedChapter;index:number;total:number}){
   const ref=useRef<HTMLElement>(null);
@@ -16,22 +18,36 @@ export function Chapter({c,index,total}:{c:FeaturedChapter;index:number;total:nu
   const reduced=useReducedMotion();
   const [clipSrc,setClipSrc]=useState<string|undefined>();
   const [playing,setPlaying]=useState(false);
+  const frameRef=useRef<HTMLDivElement>(null);
+  const mobile=useRef(false);
   const {scrollYProgress:p}=useScroll({target:ref,offset:['start end','end start']});
+  // Phones: ink starts once the whole frame is on screen and finishes while it is still fully in view.
+  const {scrollYProgress:fp}=useScroll({target:frameRef,offset:['end 0.96','start 0.22']});
+  // t: one timeline for the whole effect. 0 = pencil starts, 1 = fully inked.
+  const t=useTransform([p,fp],([sp,mp]:number[])=>mobile.current?mp:(sp-.3)/.3);
+  useEffect(()=>{
+    const mq=window.matchMedia(MOBILE);
+    const sync=()=>{mobile.current=mq.matches;p.set(p.get()+1e-6);};
+    sync();mq.addEventListener('change',sync);return()=>mq.removeEventListener('change',sync);
+  },[p]);
   // Sketch → ink → colour, then the real thing plays.
-  const reveal=useTransform(p,[.3,.6],[-.08,1.08],{clamp:true});
-  const bg=useTransform(p,[.44,.58],[PAPER,c.bg]);
-  const fg=useTransform(p,[.44,.58],[INK,c.fg]);
-  const pop=useTransform(p,[.44,.58],[ACCENT,c.pop]);
-  const popInk=useTransform(p,[.5,.51],['#ffffff',c.popInk??INK]);
+  const reveal=useTransform(t,[0,1],[-.08,1.08],{clamp:true});
+  const bg=useTransform(t,[.47,.93],[PAPER,c.bg]);
+  const fg=useTransform(t,[.47,.93],[INK,c.fg]);
+  const pop=useTransform(t,[.47,.93],[ACCENT,c.pop]);
+  const popInk=useTransform(t,[.66,.7],['#ffffff',c.popInk??INK]);
   const pencilLeft=useTransform(reveal,v=>`${Math.min(100,Math.max(0,v*100))}%`);
   const pencilOpacity=useTransform(reveal,[-.02,.04,.94,1.02],[0,1,1,0]);
-  const frameTilt=useTransform(p,[.2,.6],[-3,0]);
-  useMotionValueEvent(p,'change',v=>{
+  const frameTilt=useTransform(t,[-.33,1],[-3,0]);
+  const syncClip=()=>{
     if(!c.clip||reduced)return;
-    if(v>.18&&!clipSrc)setClipSrc(c.clip);
-    const shouldPlay=v>.6&&v<.86;
+    const sp=p.get(),tv=t.get();
+    if(sp>.12&&!clipSrc)setClipSrc(c.clip);
+    const shouldPlay=tv>=1&&sp<.88;
     if(shouldPlay!==playing){setPlaying(shouldPlay);const el=video.current;if(el){if(shouldPlay)el.play().catch(()=>{});else el.pause();}}
-  });
+  };
+  useMotionValueEvent(p,'change',syncClip);
+  useMotionValueEvent(fp,'change',syncClip);
   const n=String(index+1).padStart(2,'0');
   const host=c.live?new URL(c.live).host:`${c.slug}.sketch`;
   return <motion.section ref={ref} id={index===0?'work':undefined} className={s.chapter} style={reduced?{background:c.bg,color:c.fg,['--pop' as string]:c.pop,['--pop-ink' as string]:c.popInk??INK}:{background:bg,color:fg,['--pop' as string]:pop,['--pop-ink' as string]:popInk}} aria-labelledby={`chapter-${c.slug}`}>
@@ -49,7 +65,7 @@ export function Chapter({c,index,total}:{c:FeaturedChapter;index:number;total:nu
             {c.live&&<a className="text-link" href={c.live} target="_blank" rel="noopener noreferrer">Visit live ↗</a>}
           </div>
         </div>
-        <motion.div className={s.frameWrap} style={reduced?undefined:{rotate:frameTilt}}>
+        <motion.div ref={frameRef} className={s.frameWrap} style={reduced?undefined:{rotate:frameTilt}}>
           <div className={s.frame}>
             <div className={s.frameBar} aria-hidden="true"><i/><i/><i/><span>{host}</span></div>
             <div className={s.screen}>
