@@ -62,6 +62,39 @@ export const stories: Record<string, Project['caseStudy']> = {
     ],
     reflection: 'This project taught me to treat motion as architecture. A single source of truth for progress, one owner for the camera and tested boundaries between chapters are what let a long, ambitious scene stay predictable and smooth.',
   },
+  'basil-joseph': {
+    context: 'Basil Joseph makes feel-good films, so his production house deserved a website that makes people smile. I pitched it as a story instead of a page: Superbaby, the little hero from the company logo, guides you through Basil’s life and work, one hand-drawn scene at a time.',
+    flow: [{label:'Scroll',detail:'Lenis + GSAP ScrollTrigger'}, {label:'Scenes',detail:'Eight self-contained chapters'}, {label:'Hand-built SVG',detail:'Every part can move'}, {label:'Sound',detail:'The laugh, the crash, the flip'}],
+    architecture: [
+      {title:'A hero you scroll',detail:'The opening scene is driven entirely by scroll. Superbaby straightens the Leaning Tower, pokes it once too often and knocks it over, ending on the logo. Scrolling back rewinds the whole thing, so the visitor directs the joke.'},
+      {title:'Drawn to move',detail:'Every character and prop is hand-built SVG rather than an image. Arms, capes, eyes and debris are separate parts, so they can be animated individually, and the art stays crisp on every screen.'},
+      {title:'Play, not just read',detail:'The tickle test lets visitors rub a feather over Superbaby until he laughs Basil’s famous laugh, cut from the company’s own intro video. A giggle-o-meter, a wobbly trophy shelf you can poke, and a clapperboard that flips to reveal the first production keep the page playful.'},
+      {title:'One guide through the journey',detail:'Between scenes, a single Superbaby flies from one chapter to the next, so he carries the story through the road so far, the director’s comic book, a strip of cinema tickets for his roles and the postcard contact form.'},
+    ],
+    reflection: 'This project is where my design and engineering met fully. Character, timing and sound matter as much as code, and the best interaction is the one that makes someone laugh out loud.',
+  },
+  'call-me-santa': {
+    context: 'Parents want Christmas magic that feels personal, not a recorded message. I built and launched Call Me Santa: a parent books a call, tells Santa about their child, and the child answers a real-time voice call from Santa right in the browser.',
+    flow: [{label:'Book',detail:'Child brief + plan + checkout'}, {label:'Pay',detail:'PayPal or Dodo Payments'}, {label:'Call',detail:'ElevenLabs voice agent in the browser'}, {label:'Keepsake',detail:'Summary email + certificate'}],
+    architecture: [
+      {title:'Santa who actually knows them',detail:'The parent shares the child’s name, age, what they love and one thing they did well this year, then picks a kind mission. Santa’s voice agent uses that brief to praise the exact thing they did well, ask about their wish and set the mission.'},
+      {title:'A call that feels like a call',detail:'The call link opens a full-screen incoming-call screen that rings like a real phone, and the conversation runs in the browser on any phone, tablet or computer with a microphone. No phone number or network charges are involved.'},
+      {title:'Safe by design',detail:'Santa never asks for private details, steers tricky questions back to the parent, never promises a gift and wraps up warmly on time with his pocket watch. The child’s wish is sent privately to the parent instead.'},
+      {title:'A real product, end to end',detail:'I built bookings on Supabase, checkout with PayPal and Dodo Payments, webhooks that settle each call, transactional emails with a fallback provider, and a printable keepsake certificate. It runs on Cloudflare with three priced plans.'},
+    ],
+    reflection: 'Shipping a paid product taught me that the magic is only half of it. Refund terms, email deliverability and a calm checkout matter just as much as the voice that makes a child light up.',
+  },
+  'road-to-doomsday': {
+    context: 'With Avengers: Doomsday coming, fans needed a way to catch up on the whole Marvel Cinematic Universe in the order the story actually happens. I built Road to Doomsday: a fan-made chronicle that turns fifty-five titles into one unbroken line through time.',
+    flow: [{label:'Story order',detail:'55 titles, 1943 → Doomsday'}, {label:'Time stream',detail:'Scroll-drawn line & seals'}, {label:'Your progress',detail:'Saved in the browser'}, {label:'Archives',detail:'Characters, guides, stones, events, quiz'}],
+    architecture: [
+      {title:'A timeline you travel down',detail:'The time stream draws itself as you scroll, with a sticky year, a seal for every chapter and a rail of the characters on screen. Each title opens into its own dossier page with a short story recap.'},
+      {title:'Built around catching up',detail:'Visitors seal what they have watched, hide watched titles, take an 18-title fast track and see how many minutes they need to finish before release. Progress is stored in the browser, so there are no accounts.'},
+      {title:'A countdown that knows where you are',detail:'Opening dates differ by country, so the countdown detects the visitor’s country from their time zone and counts to local midnight on release day.'},
+      {title:'A whole universe of reference',detail:'I added archives for 75 characters, watch guides, the Infinity Stones, major events and a quiz, plus a live visitor counter backed by Redis and a dark Doom theme with a duotone image grade.'},
+    ],
+    reflection: 'A fan project is still a product. Getting fifty-five titles, seventy-five characters and a release countdown to feel calm and navigable was an exercise in content design as much as code.',
+  },
   'dodo-documentation': {
     context:'I rebuilt the Dodo Payments documentation experience as an independent React and TypeScript frontend exercise. I wanted to work on the systems that make a large documentation site usable: navigation, rich content, API reference rendering and search.',
     flow:[{label:'MDX + OpenAPI',detail:'Content and API definitions'},{label:'React + TypeScript',detail:'Navigation & reference renderer'},{label:'MiniSearch',detail:'Searchable documentation'}],

@@ -1,3 +1,23 @@
-import { Icon } from '@/components/ui/Icon';
 import { site } from '@/data/site';
-export function Footer(){return <footer id="contact" className="footer"><div className="container"><div className="eyebrow light"><span className="status-dot"/> OPEN TO OPPORTUNITIES · INDIA / REMOTE</div><div className="footer-heading"><h2>Good products start<br/>with a <em>conversation.</em></h2><a className="contact-circle" href={`mailto:${site.email}`} aria-label="Email Althafar Ali"><Icon name="mail"/></a></div><a className="email" href={`mailto:${site.email}`}>{site.email}</a><div className="footer-bottom"><span>Althafar Ali · Product Engineer</span><div><a href={site.github}>GitHub</a>{site.linkedin&&<a href={site.linkedin}>LinkedIn</a>}<a download href={site.resume||`mailto:${site.email}?subject=Resume%20request`}>{site.resume?'Download resume':'Request resume'}</a></div><span>© 2026 Althafar Ali. All rights reserved.</span></div></div></footer>}
+export function Footer(){
+  return <footer className="credits">
+    <div className="container">
+      <span className="eyebrow">THE END · FOR NOW</span>
+      <h2>Planned, then <em>built.</em></h2>
+      <dl className="credit-roll">
+        <div><dt>Written & directed by</dt><dd>Althafar Ali</dd></div>
+        <div><dt>Planning & design</dt><dd>Althafar Ali</dd></div>
+        <div><dt>Engineering</dt><dd>Althafar Ali</dd></div>
+        <div><dt>Filmed on location in</dt><dd>India · working worldwide</dd></div>
+        <div><dt>Coming soon</dt><dd>Building in public, on video</dd></div>
+      </dl>
+      <div className="credits-bottom">
+        <a href={`mailto:${site.email}`}>{site.email}</a>
+        <a href={site.github}>GitHub</a>
+        {site.linkedin&&<a href={site.linkedin}>LinkedIn</a>}
+        {site.resume&&<a href={site.resume} download>Resume</a>}
+        <span>© 2026 Althafar Ali</span>
+      </div>
+    </div>
+  </footer>;
+}

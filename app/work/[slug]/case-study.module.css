@@ -36,3 +36,16 @@
  .system li{padding:1.35rem}.system li h3{font-size:1.125rem}
  .heroMedia{gap:1.40625rem;padding:1.6875rem}.storyAside h2{font-size:1.96875rem}
 }
+
+/* Sketchbook pass */
+.hero h1{font-family:var(--font-display);font-variation-settings:'wdth' 85;letter-spacing:-.05em}
+.heroMedia{border:2.5px solid var(--ink);border-radius:20px;box-shadow:12px 14px 0 var(--ink);background:var(--paper-2)}
+.heroMedia img{box-shadow:none;border-radius:10px}
+.system ol{border:2.5px solid var(--ink);border-radius:18px;overflow:hidden;box-shadow:8px 10px 0 var(--accent)}
+.chapters article{border-top:2px dashed var(--line)}
+.gallery img{border:2px solid var(--ink);border-radius:16px;background:var(--card)}
+.reflection,.next,.sectionLabel{border-top:2px dashed var(--line)}
+.reflection h2,.introduction h2,.storyAside h2{font-family:var(--font-display)}
+.reflection p{font-family:var(--font-serif);font-style:italic;font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.4}
+.next h2{font-family:var(--font-display);font-variation-settings:'wdth' 80}
+.next>a:hover h2{color:var(--accent)}
